@@ -10,3 +10,7 @@ Visio QA 的泛化：不限于 Visio，做成通用的"Agent 产出物质量门�
 ## 先做
 - 把 Visio QA 的 geometry_qa 提取为独立 MCP Server
 - 然后扩展到前端视觉回归检测
+
+## 许可证
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
